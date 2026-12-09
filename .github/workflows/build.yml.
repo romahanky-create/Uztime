@@ -1,7 +1,10 @@
+name: Build APK
 
-    branches: [ main 
+on:
+  push:
+    branches: [ main ]
 
-jobs
+jobs:
   build:
     runs-on: ubuntu-latest
     steps:
@@ -20,4 +23,3 @@ jobs
 
     - name: Build APK
       run: ./gradlew assembleRelease
-
